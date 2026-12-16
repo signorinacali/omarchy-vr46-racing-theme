@@ -24,6 +24,14 @@ The repository should be named `omarchy-vr46-racing-theme` so Omarchy installs i
 
 Omarchy currently applies one active wallpaper across all connected displays. The theme includes coordinated wallpapers, but separate simultaneous wallpapers per monitor require support from the desktop wallpaper service and are not provided by a portable Omarchy theme.
 
-## Credits and rights
+## Credits & Attribution
 
-This is an independent fan theme and is not affiliated with or endorsed by Valentino Rossi, VR46, Yamaha, or MotoGP. See [ARTWORK.md](ARTWORK.md) for image provenance. The theme author should confirm the applicable Gemini terms and rights for recognizable marks before redistributing the images; the attribution notes are not a license grant.
+The wallpapers for the Omarchy VR46 theme were created as a collaborative tribute to Valentino Rossi:
+
+- **Art Direction & Concept:** Designed and prompted by [@signorinacali](https://github.com/signorinacali)
+- **AI Tool:** Generated via Google Gemini (Image Generation)
+- **Inspiration:** Homage to Valentino Rossi (VR46), MotoGP legacy, and the iconic "Soleluna" (Sun & Moon) aesthetic.
+- **License / Usage:** Distributed under [Creative Commons Attribution 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) or [CC0 (Public Domain Dedication)](https://creativecommons.org/publicdomain/zero/1.0/).
+- *In accordance with Google's Generative AI Terms of Service, Google does not claim ownership or copyright over generated content.*
+
+This is an independent fan theme and is not affiliated with or endorsed by Valentino Rossi, VR46, Yamaha, or MotoGP. See [ARTWORK.md](ARTWORK.md) for image provenance. 
